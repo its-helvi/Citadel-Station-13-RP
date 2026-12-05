@@ -1005,9 +1005,6 @@
 /turf/simulated/floor/plating,
 /area/medical/virology)
 "aIM" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
 /obj/machinery/door/blast/regular{
 	density = 0;
 	icon_state = "pdoor0";
@@ -1027,6 +1024,9 @@
 	},
 /obj/structure/grille,
 /obj/structure/window/phoronreinforced/full,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
 "aKR" = (
@@ -3338,6 +3338,14 @@
 	},
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
+	},
+/obj/machinery/button/remote/blast_door{
+	dir = 4;
+	id = "xenobiocrdiv";
+	name = "Containment Blast Doors";
+	pixel_x = -25;
+	req_access = list(55);
+	pixel_y = 11
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/rnd/xenobiology)
@@ -9827,6 +9835,12 @@
 	frequency = 2347;
 	id = "killroom_in";
 	power_rating = 5000
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/obj/structure/disposaloutlet{
+	dir = 1
 	},
 /turf/simulated/floor/bluegrid,
 /area/rnd/xenobiology)
@@ -20175,6 +20189,17 @@
 /obj/machinery/portable_atmospherics/canister/nitrogen,
 /turf/simulated/floor/tiled,
 /area/rnd/storage)
+"omB" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/obj/structure/plasticflaps/mining,
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "omH" = (
 /obj/structure/window/reinforced,
 /obj/structure/table/glass,
@@ -23103,6 +23128,22 @@
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
+"qhP" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/obj/machinery/door/blast/regular{
+	id = "xenobiocrdiv";
+	layer = 8;
+	name = "Divider Blast Door"
+	},
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology,
+/area/rnd/xenobiology)
 "qhV" = (
 /obj/effect/floor_decal/industrial/warning/dust,
 /obj/effect/floor_decal/industrial/warning/dust/corner{
@@ -29117,10 +29158,11 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/rnd/workshop)
 "uEv" = (
-/obj/structure/disposaloutlet{
-	dir = 8
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
 	},
-/obj/structure/disposalpipe/trunk{
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/bluegrid,
@@ -29837,6 +29879,17 @@
 	},
 /turf/simulated/floor/tiled,
 /area/medical/medbay_emt_bay)
+"viw" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/structure/plasticflaps/mining,
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "viH" = (
 /obj/structure/closet,
 /turf/simulated/floor/plating,
@@ -30949,6 +31002,21 @@
 /obj/effect/floor_decal/borderfloorwhite,
 /turf/simulated/floor/tiled/white,
 /area/medical/resleeving)
+"vYa" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/obj/machinery/door/blast/regular{
+	id = "xenobiocrdiv";
+	layer = 8;
+	name = "Divider Blast Door"
+	},
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "vYh" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -38935,9 +39003,9 @@ mDp
 oNw
 skr
 eLj
-eLj
-vLZ
-vLZ
+uEv
+viw
+qhP
 pFL
 wwD
 huR
@@ -39129,9 +39197,9 @@ mDp
 oNw
 skr
 eLj
-eLj
-vLZ
-vLZ
+uEv
+omB
+vYa
 dsi
 ilx
 ilx
@@ -39324,8 +39392,8 @@ oNw
 skr
 jpQ
 uEv
-vLZ
-vLZ
+viw
+vYa
 dsi
 ilx
 ilx
